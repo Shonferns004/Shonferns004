@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="WALLET TRACKER — An Expo finance tracker experimenting with Clerk auth, TensorFlow.js on-device inference, ">
+  <defs>
+    <linearGradient id="p12bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="55%" stop-color="#080D1A"/>
+      <stop offset="100%" stop-color="#0B0714"/>
+    </linearGradient>
+    <radialGradient id="p12glow" cx="78%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#00F5FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="p12dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#1E293B"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#p12bg)"/>
+  <rect width="1200" height="630" fill="url(#p12dots)" opacity="0.6"/>
+  <rect width="1200" height="630" fill="url(#p12glow)"/>
+  <rect x="1" y="1" width="1198" height="628" rx="14" fill="none" stroke="#1A2C44" stroke-width="1.4"/>
+  <path d="M1 24 L1 1 L24 1 M1176 1 L1199 1 L1199 24 M1 606 L1 629 L24 629 M1176 629 L1199 629 L1199 606" fill="none" stroke="#00F5FF" stroke-width="2.2"/>
+
+  <text x="64" y="64" fill="#00F5FF" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="2.6">SEC.03 // MOBILE ML · EXPO</text>
+  <text x="1136" y="64" text-anchor="end" fill="#475569" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.6">SHON.EXE // LAB-04</text>
+  <text x="1136" y="128" text-anchor="end" fill="#64748B" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.4">&#9679; SOURCE REPOSITORY</text>
+
+  <text x="64" y="150" fill="#F8FAFC" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="58" font-weight="800" letter-spacing="1">WALLET TRACKER</text>
+  <rect x="64" y="168" width="118" height="4" rx="2" fill="#00F5FF"/>
+
+  <text x="64" y="222" fill="#94A3B8" font-family="'Avenir Next', 'Inter', -apple-system, Helvetica, sans-serif" font-size="20.5">An Expo finance tracker experimenting with Clerk auth,</text>
+<text x="64" y="253" fill="#94A3B8" font-family="'Avenir Next', 'Inter', -apple-system, Helvetica, sans-serif" font-size="20.5">TensorFlow.js on-device inference, Cloudinary media, and a</text>
+<text x="64" y="284" fill="#94A3B8" font-family="'Avenir Next', 'Inter', -apple-system, Helvetica, sans-serif" font-size="20.5">fast FlashList interface.</text>
+
+  <rect x="64" y="486" width="58" height="30" rx="6" fill="#0A1220" stroke="#1E324B"/>
+<rect x="64" y="492" width="3" height="18" rx="1.5" fill="#00F5FF"/>
+<text x="76" y="506" fill="#CBD5E1" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="11">EXPO</text>
+<rect x="132" y="486" width="68" height="30" rx="6" fill="#0A1220" stroke="#1E324B"/>
+<rect x="132" y="492" width="3" height="18" rx="1.5" fill="#00F5FF"/>
+<text x="144" y="506" fill="#CBD5E1" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="11">CLERK</text>
+<rect x="210" y="486" width="151" height="30" rx="6" fill="#0A1220" stroke="#1E324B"/>
+<rect x="210" y="492" width="3" height="18" rx="1.5" fill="#00F5FF"/>
+<text x="222" y="506" fill="#CBD5E1" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="11">TENSORFLOW.JS</text>
+<rect x="371" y="486" width="120" height="30" rx="6" fill="#0A1220" stroke="#1E324B"/>
+<rect x="371" y="492" width="3" height="18" rx="1.5" fill="#00F5FF"/>
+<text x="383" y="506" fill="#CBD5E1" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="11">CLOUDINARY</text>
+
+
+  <text x="64" y="566" fill="#475569" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="11">github.com/Shonferns004/Wallet-Tracker</text>
+
+  <rect x="748" y="168" width="388" height="352" rx="14" fill="#070C17" stroke="#1B3552" stroke-width="1.4"/>
+<path d="M748 214 L1136 214" stroke="#1B3552" stroke-width="1.2"/>
+<circle cx="770" cy="191" r="5" fill="#FF2A6D" opacity="0.9"/>
+<circle cx="790" cy="191" r="5" fill="#FACC15" opacity="0.9"/>
+<circle cx="810" cy="191" r="5" fill="#39FF88" opacity="0.9"/>
+<rect x="840" y="181" width="272" height="20" rx="10" fill="#0B1526" stroke="#16273D"/>
+<text x="852" y="195" fill="#64748B" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="9.5">shonferns004 / wallet</text>
+<circle cx="1110" cy="191" r="4" fill="#00F5FF"><animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<rect x="766" y="230" width="352" height="272" rx="9" fill="#050A14" stroke="#12233A"/>
+<text x="784" y="260" fill="#64748B" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="9.5">TOTAL BALANCE</text>
+<text x="784" y="288" fill="#E2E8F0" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="700">₹ 48,290</text>
+<text x="784" y="306" fill="#39FF88" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="9.5">+ 6.2% THIS MONTH</text>
+<circle cx="796" cy="336" r="8" fill="#00F5FF" opacity="0.80"/>
+<rect x="814" y="330" width="140.8" height="5" rx="2.5" fill="#E2E8F0" opacity="0.7"/>
+<text x="1102" y="338" text-anchor="end" fill="#94A3B8" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="9.5">- ₹120</text>
+<circle cx="796" cy="370" r="8" fill="#00F5FF" opacity="0.60"/>
+<rect x="814" y="364" width="140.8" height="5" rx="2.5" fill="#E2E8F0" opacity="0.7"/>
+<text x="1102" y="372" text-anchor="end" fill="#94A3B8" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="9.5">- ₹210</text>
+<circle cx="796" cy="404" r="8" fill="#00F5FF" opacity="0.40"/>
+<rect x="814" y="398" width="140.8" height="5" rx="2.5" fill="#E2E8F0" opacity="0.7"/>
+<text x="1102" y="406" text-anchor="end" fill="#94A3B8" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="9.5">- ₹300</text>
+
+  <rect x="748" y="540" width="388" height="34" rx="8" fill="#070C17" stroke="#16354E"/>
+  <text x="764" y="562" fill="#64748B" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="10">FULL-STACK ENGINEERING · Wallet-Tracker</text>
+  <circle cx="1116" cy="557" r="4" fill="#00F5FF"><animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/></circle>
+</svg>
