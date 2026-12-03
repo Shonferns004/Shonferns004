@@ -8,20 +8,6 @@
 
 <br />
 
-<a href="https://shon-portfolio-sigma.vercel.app">
-  <img src="./assets/ascii-portrait.gif" alt="SHON.EXE — Animated Monochrome ASCII Self-Portrait" width="100%" />
-</a>
-
-<details>
-  <summary><sub><code>[ VIEW ORIGINAL STATIC ASCII PORTRAIT ]</code></sub></summary>
-  <br />
-  <img src="./assets/ascii-portrait.png" alt="Monochrome ASCII Portrait — Original Static Artwork" width="92%" />
-  <br />
-  <sub><em>Monochrome ASCII self-portrait · 144 × 96 character grid · luminance-mapped glyphs</em></sub>
-</details>
-
-<br />
-
 <img src="./assets/divider-cyber.svg" alt="" width="100%" />
 
 <!-- ========================================================================= -->
